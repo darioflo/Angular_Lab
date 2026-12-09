@@ -1,0 +1,45 @@
+# Metodos mas utilizados de arrays
+
+- map(): crea un nuevo array transformando cada elemento.
+
+- filter(): crea un nuevo array con los elementos que cumplen una condicion.
+
+- reduce(): convierte todos los elementos en un unico resultado acumulado.
+
+- forEach(): recorre y ejecuta una accion por cada elemento.
+
+- find(): devuelve el primer elemento que cumple una condicion.
+
+- findIndex(): devuelve la posicion del primer elemento que cumple una condicion.
+
+- includes(): indica si el array contiene un valor.
+
+- some(): indica si al menos un elemento cumple una condicion.
+
+- every(): indica si todos los elementos cumplen una condicion.
+
+- push(): agrega uno o varios elementos al final del array.
+
+- pop(): elimina y devuelve el ultimo elemento.
+
+- unshift(): agrega uno o varios elementos al principio del array.
+
+- shift(): elimina y devuelve el primer elemento.
+
+- slice(): devuelve una parte del array sin modificarlo.
+
+- splice(): elimina, agrega o reemplaza elementos y modifica el array original.
+
+- concat(): une dos o mas arrays sin modificar los originales.
+
+- sort(): ordena los elementos y modifica el array original.
+
+- reverse(): invierte el orden y modifica el array original.
+
+- flat(): aplana arrays dentro de arrays.
+
+- flatMap(): transforma los elementos y aplana el resultado.
+
+- join(): convierte los elementos del array en un texto.
+
+- indexOf(): devuelve la posicion de la primera coincidencia o -1 si no la encuentra.
