@@ -226,5 +226,38 @@ export function obtenerResumenReservas(
   reservas: Reserva[],
   habitaciones: Habitacion[],
 ): ResumenReserva[] {
-  return [];
+  let reservasConfirmadas = reservas.filter(
+    (reserva) => reserva.estado === 'confirmada',
+  );
+  let resumenReservas = reservasConfirmadas.map(
+    (reserva) =>
+      ({
+        reservaId: reserva.id,
+        cliente: reserva.cliente,
+        total: calcularImporteTotalReserva(
+          {
+            idHabitacion: reserva.id,
+            estadoHabitacion: reserva.estado,
+            cantHuespedes: reserva.huespedes,
+            cantNoches: reserva.noches,
+          },
+          habitaciones,
+        ),
+      }) as ResumenReserva,
+  );
+  return resumenReservas;
+}
+
+function calcularImporteTotalReserva(
+  datosReserva: {
+    idHabitacion: number;
+    estadoHabitacion: string;
+    cantHuespedes: number;
+    cantNoches: number;
+  },
+  habitaciones: Habitacion[],
+): number {
+  let importeTotal = 0;
+
+  return 0;
 }
